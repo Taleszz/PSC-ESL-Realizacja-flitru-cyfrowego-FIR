@@ -1,0 +1,13 @@
+OK  v2 wykryty  obcięcie zamiast zaokrąglenia
+OK  v2 wykryty  remis zaokrąglany w dół
+OK  v2 wykryty  brak nasycenia (zawinięcie)
+OK  v2 wykryty  akumulator 29 bitów (o 1 za wąski wobec najgorszego przypadku)
+OK  v2 przeżył  akumulator 30 bitów (ciasna granica z rachunku)
+OK  v0 wykryty  współczynniki przesunięte o jeden
+OK  v1 wykryty  symetria: pominięta środkowa para
+OK  v2 wykryty  symetria: zła para próbek
+OK  v2 wykryty  stan filtra nie jest static (reset co próbkę)
+OK  v2 wykryty  CH1 z bitów [29:16] zamiast [31:18]
+OK  v2 wykryty  brak pętli zwrotnej CH2
+OK  v3 wykryty  v3 ze współczynnikami Q1.15 przy wzorcu Q1.11
+zapisano results/mutanty.md

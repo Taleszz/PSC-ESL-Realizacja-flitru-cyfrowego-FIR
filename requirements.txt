@@ -1,0 +1,8 @@
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+pytest>=7
+python-pptx>=1.0   # tylko do make slides (prezentacja)
+markdown>=3.5      # tylko do make pdf (sprawozdanie)
+playwright>=1.40   # tylko do make pdf; potem: python -m playwright install chromium
+pypdf>=4           # tylko do make pdf

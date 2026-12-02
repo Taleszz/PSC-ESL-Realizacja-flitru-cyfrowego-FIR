@@ -1,0 +1,6 @@
+wariant,csynth_ii,csynth_lat_min,csynth_lat_max,csynth_clk_ns,csynth_lut,csynth_ff,csynth_dsp,csynth_bram,cosim_status,cosim_ii_avg,cosim_lat_avg,tb_pass_count,impl_lut,impl_ff,impl_dsp,impl_bram,impl_clk_ns
+0,41,,,,,,1,,,,,,,,,,
+1,25,,,,,,1,,,,,,,,,,
+2,1,,,,,,13,,,,,,,,,,
+3,1,,,,,,10,,,,,,,,,,
+4,1,,,,,,0,,,,,,,,,,

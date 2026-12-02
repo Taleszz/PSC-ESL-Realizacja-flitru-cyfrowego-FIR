@@ -1,0 +1,19 @@
+dane: 25090 słów wejściowych, 16 wektorów, wzorzec golden_q15.dat
+  reczny_skok_0.5              40 próbek  ok
+  impuls_max                   41 próbek  ok
+  impuls_min                   41 próbek  ok
+  skok_max                     64 próbek  ok
+  skok_min                     64 próbek  ok
+  najgorszy_dodatni            40 próbek  ok
+  najgorszy_ujemny             40 próbek  ok
+  nyquist                      64 próbek  ok
+  zera                        100 próbek  ok
+  male_lsb                    500 próbek  ok
+  dlugi_max                  2000 próbek  ok
+  sinus_1MHz                  400 próbek  ok
+  sinus_10MHz                 400 próbek  ok
+  sinus_1MHz_plus_10MHz       800 próbek  ok
+  losowe_w_zakresie         10000 próbek  ok
+  losowe_pelny_zakres       10000 próbek  ok
+wyniki: 25090 z 25090 oczekiwanych, różnice wyniku: 0, błędy pakowania słowa: 0
+PASS: bit w bit wobec modelu bitowego (golden_q15.dat)

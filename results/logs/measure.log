@@ -1,0 +1,5 @@
+{'wariant': 0, 'format': 'Q1.15', 'tlumienie_model_db': 57.9, 'tlumienie_zmierzone_db': 58.1, 'max_blad_lsb': 1.04, 'rms_blad_lsb': 0.352}
+{'wariant': 1, 'format': 'Q1.15', 'tlumienie_model_db': 57.9, 'tlumienie_zmierzone_db': 58.1, 'max_blad_lsb': 1.04, 'rms_blad_lsb': 0.352}
+{'wariant': 2, 'format': 'Q1.15', 'tlumienie_model_db': 57.9, 'tlumienie_zmierzone_db': 58.1, 'max_blad_lsb': 1.04, 'rms_blad_lsb': 0.352}
+{'wariant': 3, 'format': 'Q1.11', 'tlumienie_model_db': 51.7, 'tlumienie_zmierzone_db': 51.8, 'max_blad_lsb': 11.03, 'rms_blad_lsb': 2.745}
+{'wariant': 4, 'format': 'Q1.11', 'tlumienie_model_db': 51.7, 'tlumienie_zmierzone_db': 51.8, 'max_blad_lsb': 11.03, 'rms_blad_lsb': 2.745}

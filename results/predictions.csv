@@ -1,0 +1,6 @@
+wariant,zmiana,ii_pred,lat_pred,dsp_pred,msps40_pred,msps100_pred,uwagi
+0,"1 MAC, potok po współczynnikach (odniesienie)",40,39,1,1.0,2.5,
+1,symetria: K/2 mnożeń,24,23,1,1.667,4.167,sumator przed mnożarką w DSP48E1
+2,potok funkcji II = 1,1,8,16,40.0,100.0,
+3,współczynniki Q1.11 zamiast Q1.15,1,8,16,40.0,100.0,"15x12 bitów nadal mieści się w DSP48E1 25x18 -> DSP bez zmian, mniej FF/LUT w sumatorach"
+4,mnożenia w logice (BIND_OP fabric),1,8,0,40.0,100.0,ok. +1000-2000 LUT wobec v3

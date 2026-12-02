@@ -1,0 +1,10 @@
+commit        43cea19 (niezatwierdzone zmiany)
+python        3.13.18
+numpy         2.5.3
+scipy         1.18.1
+matplotlib    3.11.2
+g++           g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+vitis-run     brak w PATH (synteza nie uruchomiona tutaj)
+ziarno        2026
+układ         xc7z020clg484-1 (Eclypse Z7)
+zegar HLS     100 MHz, zegar płytki 40 MHz

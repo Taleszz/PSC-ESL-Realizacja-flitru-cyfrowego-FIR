@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 222" style="font-variant-ligatures: none" font-family="Carlito, Calibri, 'Segoe UI', Arial, sans-serif">
+  <defs>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#3c3c3a"/>
+    </marker>
+  </defs>
+  <rect width="880" height="222" fill="#ffffff"/>
+  <!-- ramka płytki -->
+  <rect x="164" y="28" width="544" height="150" rx="8" fill="none" stroke="#8a8a85" stroke-dasharray="6 5"/>
+  <text x="176" y="47" font-size="13" fill="#5b5b57">Eclypse Z7 (Zynq-7020)</text>
+
+  <!-- bloki -->
+  <g font-size="13" fill="#1d1d1b" text-anchor="middle">
+    <rect x="10" y="62" width="120" height="86" rx="6" fill="#f4f4f1" stroke="#8a8a85"/>
+    <text x="70" y="88" font-size="15" font-weight="bold">PicoScope</text>
+    <text x="70" y="107">generator</text>
+    <text x="70" y="124">1 Hz – 15 MHz</text>
+
+    <rect x="178" y="62" width="130" height="86" rx="6" fill="#f1f6f2" stroke="#166837"/>
+    <text x="243" y="88" font-size="15" font-weight="bold">Zmod Scope</text>
+    <text x="243" y="107">ADC 14 b, 40 MS/s</text>
+    <text x="243" y="124">±1 V, złącze A</text>
+
+    <rect x="366" y="56" width="150" height="98" rx="6" fill="#166837" stroke="#166837"/>
+    <text x="441" y="83" font-size="15" font-weight="bold" fill="#ffffff">fir (Vitis HLS)</text>
+    <text x="441" y="102" fill="#ffffff">v2: K = 32, II = 1</text>
+    <text x="441" y="119" fill="#ffffff">13 DSP</text>
+    <text x="441" y="136" fill="#ffffff">ap_clk 40 MHz</text>
+
+    <rect x="574" y="62" width="120" height="86" rx="6" fill="#f1f6f2" stroke="#166837"/>
+    <text x="634" y="88" font-size="15" font-weight="bold">Zmod AWG</text>
+    <text x="634" y="107">DAC 14 b</text>
+    <text x="634" y="124">±1,25 V, złącze B</text>
+
+    <rect x="752" y="62" width="118" height="86" rx="6" fill="#f4f4f1" stroke="#8a8a85"/>
+    <text x="811" y="88" font-size="15" font-weight="bold">PicoScope</text>
+    <text x="811" y="107">widmo</text>
+    <text x="811" y="124">A = CH1, B = CH2</text>
+  </g>
+
+  <!-- strzałki -->
+  <g stroke="#3c3c3a" stroke-width="1.6" fill="none">
+    <line x1="130" y1="105" x2="176" y2="105" marker-end="url(#g)"/>
+    <line x1="308" y1="105" x2="364" y2="105" marker-end="url(#g)"/>
+    <line x1="516" y1="105" x2="572" y2="105" marker-end="url(#g)"/>
+    <line x1="694" y1="94" x2="750" y2="94" marker-end="url(#g)"/>
+    <line x1="694" y1="116" x2="750" y2="116" marker-end="url(#g)"/>
+  </g>
+  <g font-size="12" fill="#3c3c3a" text-anchor="middle">
+    <text x="153" y="94">analog</text>
+    <text x="337" y="83">AXI4-S</text>
+    <text x="337" y="96">32 b</text>
+    <text x="545" y="83">AXI4-S</text>
+    <text x="545" y="96">32 b</text>
+    <text x="722" y="86">CH1</text>
+    <text x="722" y="134">CH2</text>
+  </g>
+
+  <!-- formaty słów -->
+  <g font-size="12.5" fill="#5b5b57" text-anchor="middle">
+    <line x1="337" y1="112" x2="337" y2="190" stroke="#b5b5b0" stroke-dasharray="2 3"/>
+    <text x="300" y="204">wejście: CH1 = [31:16]</text>
+    <line x1="545" y1="112" x2="545" y2="190" stroke="#b5b5b0" stroke-dasharray="2 3"/>
+    <text x="560" y="204">wyjście: [31:18] = y (filtr), [15:0] = x (pętla zwrotna)</text>
+  </g>
+</svg>
